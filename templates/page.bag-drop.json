@@ -11,13 +11,74 @@
   "sections": {
     "main": {
       "type": "main-page",
+      "disabled": true,
       "settings": {
         "padding_top": 28,
         "padding_bottom": 28
       }
+    },
+    "image_with_text_iVTKbf": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_QpMb68": {
+          "type": "heading",
+          "settings": {
+            "heading": "THE NEXT FORM.",
+            "heading_size": "h1"
+          }
+        },
+        "text_Nh8cig": {
+          "type": "text",
+          "settings": {
+            "text": "<p>La sopravvivenza prende forma. La prossima creazione MURDIS unisce una silhouette essenziale a un manico scultoreo. Il primo drop sarà disponibile in 50 esemplari.</p>",
+            "text_style": "body"
+          }
+        },
+        "button_3YGnc7": {
+          "type": "button",
+          "settings": {
+            "button_label": "ACCEDI ALLA LISTA",
+            "button_link": "#murdis-drop-waitlist",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_QpMb68",
+        "text_Nh8cig",
+        "button_3YGnc7"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/IMG_2397.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "custom_liquid_6xUQb4": {
+      "type": "custom-liquid",
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "custom_liquid": "<section id=\"murdis-drop-waitlist\" aria-labelledby=\"murdis-waitlist-heading\" style=\"background:#101010;color:#f2f2f2;text-align:center;padding:clamp(44px,7vw,100px) 20px;scroll-margin-top:100px;\">\n<style>#murdis-drop-waitlist h2{color:#f2f2f2;margin:0 0 16px;font-size:clamp(28px,5vw,48px);letter-spacing:.08em}#murdis-drop-waitlist p{margin:0 auto 24px;max-width:480px;line-height:1.55}#murdis-drop-waitlist .md-form{max-width:540px;margin:auto;text-align:left}#murdis-drop-waitlist .md-row{display:flex;gap:8px;align-items:stretch}#murdis-drop-waitlist input[type=email]{box-sizing:border-box;min-width:0;width:100%;border:1px solid #838383;background:#171717;color:#fff;padding:15px;font:inherit;border-radius:0}#murdis-drop-waitlist button{border:1px solid #ececec;background:#ececec;color:#111;letter-spacing:.08em;font:inherit;font-weight:600;padding:14px 22px;cursor:pointer;white-space:nowrap}#murdis-drop-waitlist a{color:inherit;text-decoration:underline}#murdis-drop-waitlist small{display:block;color:#b5b5b5;line-height:1.5;margin:12px 0 0;font-size:12px}#murdis-drop-waitlist :focus-visible{outline:2px solid #fff;outline-offset:3px}@media(max-width:600px){#murdis-drop-waitlist .md-row{flex-direction:column}#murdis-drop-waitlist button{width:100%}}</style>\n<p style=\"letter-spacing:.19em;font-size:12px;color:#c5c5c5;\">MURDIS / NEXT DROP</p><h2 id=\"murdis-waitlist-heading\">WAIT FOR THE DROP.</h2><p>Iscriviti per ricevere le notizie sul lancio e l'accesso anticipato alla prossima creazione MURDIS.</p>\n{% form 'customer', id: 'MurdisBagWaitlist' %}\n<input type=\"hidden\" name=\"contact[tags]\" value=\"newsletter,murdis-bag-drop\">\n<div class=\"md-form\">\n{% if form.posted_successfully? %}<p role=\"status\" style=\"color:#fff\">Sei nella lista. Grazie per far parte di MURDIS.</p>{% else %}\n{% if form.errors %}<div role=\"alert\">{{ form.errors | default_errors }}</div>{% endif %}\n<label for=\"MurdisBagEmail\" style=\"display:block;margin-bottom:8px;color:#f2f2f2;\">Email</label><div class=\"md-row\"><input type=\"email\" id=\"MurdisBagEmail\" name=\"contact[email]\" autocomplete=\"email\" autocorrect=\"off\" autocapitalize=\"off\" required placeholder=\"Il tuo indirizzo email\"><button type=\"submit\">ISCRIVITI</button></div><small>Iscrivendoti accetti di ricevere comunicazioni email da MURDIS sul drop. Puoi disiscriverti in ogni momento. <a href=\"{{ shop.privacy_policy.url }}\">Informativa sulla privacy</a>.</small>\n{% endif %}</div>\n{% endform %}\n</section>",
+        "color_scheme": "",
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
     }
   },
   "order": [
-    "main"
+    "main",
+    "image_with_text_iVTKbf",
+    "custom_liquid_6xUQb4"
   ]
 }
